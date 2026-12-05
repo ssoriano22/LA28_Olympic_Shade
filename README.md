@@ -7,7 +7,13 @@ This repository contains files related to the Final Project Task 2 assignment "U
 The below directory tree maps out the layout of this repository:
 
 ```
-TBD
+.
+├── data                            # Added to .gitignore
+│   ├── la28-facilities.csv         # LA28 Facilities CSV
+│   └── tl_2026_us_uac20            # U.S. Census Bureau TIGER/Line Shapefile Urban Areas
+├── olympic_heat_shade.ipynb        # Jupyter Notebook for project analysis
+├── .gitignore
+└── README.md
 ```
 
 ## Data
